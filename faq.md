@@ -57,6 +57,4 @@ You can also use a username & password with SSH, but in this case you need to in
 
 ## I don't have access to or want to use Google Play, can I install MGit another way?
 
-Yes you can side-load MGit by downloading the latest build (or older build) for the [releases page here on Github](https://github.com/maks/MGit/releases)
-
-In the future, MGit maybe submitted to other distribution services such as F-droid or Amazon market.
+Yes you can [install MGit from F-Droid here](https://f-droid.org/en/packages/com.manichord.mgit/)
