@@ -65,6 +65,8 @@ As of MGit 1.5.2, password protected private keys are supported.
 
 The username is usually supplied as the first part git remote url, eg. `git@github.com:maks/MGit` while the password can be entered in the password field in the "Clone  Repo" dialog.
 
+**NOTE:** GitHub no longer supports using username+password, instead to use MGit with GitHub you can either [use SSH](https://github.com/maks/MGit/wiki/UserManual#ssh) or use [a personal auth token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
+
 #### Private Key Authentication
 
 If you have a public/private key and you have [setup your public key](https://help.github.com/articles/connecting-to-github-with-ssh/) then you can add your SSH private keys via MGits Settings.
